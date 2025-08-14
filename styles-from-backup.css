@@ -1,0 +1,481 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Mono", monospace;
+  background: linear-gradient(to bottom, #ddd, transparent 80px);
+}
+
+header {
+  padding: 20px 40px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 999;
+}
+
+header a {
+  text-decoration: none;
+}
+
+.modlista-logo {
+  letter-spacing: 1px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.modlista-logo img {
+  max-height: 55px;
+  /* background: #fff; */
+}
+
+.tagline {
+  font-size: 14px;
+  font-weight: normal;
+  color: #333;
+  margin: -5px 0 0 3px;
+  text-shadow: 0 0 black;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px 70px 0;
+  background-image: 
+    linear-gradient(to top, rgba(232,171,24,.7), transparent 50%),
+    url(images/hero-bg-iu-trans.webp);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: bottom;
+  background-blend-mode:color;
+  position: relative;
+  min-height: 200px;
+}
+
+.how-it-works {
+  background-color: #fff;
+  background-image: 
+    linear-gradient(to bottom, rgba(232,171,24,.7), transparent 15%);
+  padding: 20px;
+  text-align: center;
+  margin-top: 0;
+}
+
+.how-it-works h2,
+.community h2 {
+  font-size: 32px;
+  margin-top:0
+}
+
+.community h2 {
+  margin-top:30px
+}
+
+
+.hero h1 {
+  font-size: 46px;
+  margin: 0;
+  line-height: 0.9;
+  position: relative;
+  z-index: 98;
+  text-shadow: 0 0 24px #fff;
+}
+
+.hero .buttons {
+  /* position: relative; */
+  z-index: 99;
+  word-spacing: -5px;
+  margin-top:10px
+}
+
+.hero .buttons a:nth-of-type(2) {
+  background: #e8ab18;
+  color: #fff;
+}
+
+.buttons a {
+  background-color: #de6709;
+  color: #fff;
+  padding: 14px 28px;
+  margin: 10px;
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 28px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.buttons a {
+  box-shadow: 0 0 50px #ddd;
+}
+
+.buttons a:hover {
+  background-color: #A9A9A9 !important;
+  color: #fff !important;
+  border-color: #fff !important;
+  box-shadow: 0 0 140px;
+}
+
+.buttons a:nth-of-type(1):hover {
+  background-color: #A9A9A9 !important;
+}
+
+nav a {
+  margin-left: 5px !important;
+  text-decoration: none;
+  color: #555;
+  /* font-weight: bold; */
+  border: 1px solid #A9A9A9;
+  font-size: 0.8rem;
+  letter-spacing: 0.5;
+  padding: 5px 15px;
+  box-shadow: 0 0 20px #ccc;
+  background: #fff;
+  border-radius: 28px;
+}
+
+nav a:nth-of-type(2) {
+  background: #A9A9A9;
+  color: #fff;
+}
+
+nav a:hover {
+  background-color: #e8ab18;
+  color: #fff !important;
+}
+
+h1, h2, h3 {
+  font-family: "Roboto Flex", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  color: #444;
+  border-radius: 200px;
+}
+
+
+.why h2,
+.about h2 {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.why p,
+.about p {
+  max-width: 70%;
+  margin: 0 auto;
+}
+
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 100px;
+}
+
+.step {
+  max-width: 25%;
+  text-align: center;
+}
+
+.step-icon {
+  width: 75px;
+  height: 75px;
+  background: #e8ab18;
+  border-radius: 0;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-icon:after {
+  content: '';
+  width: 75px;
+  height: 75px;
+  background-image: url(images/step-icons-bg.png) !important;
+  background-repeat: no-repeat;
+  background-position: -9px -5px;
+  background-size: 230%;
+  filter: invert(100%);
+  opacity: 80%;
+}
+
+.step:nth-of-type(1) .step-icon {
+  transform: rotate(45deg);
+}
+
+.step:nth-of-type(1) .step-icon:after {
+  transform: rotate(-45deg);
+}
+
+.step:nth-of-type(2) .step-icon {
+  background-color: #A9A9A9;
+  transform: rotate(45deg);
+}
+
+.step:nth-of-type(2) .step-icon:after {
+  /* filter: invert(100%);
+  opacity: 80%; */
+  transform: rotate(-45deg);
+  background-position: -2px -80px;
+  background-size: 210%;
+}
+
+.step:nth-of-type(3) .step-icon {
+  background:#de6709;
+  transform: rotate(45deg);
+}
+
+.step:nth-of-type(3) .step-icon:after {
+  background-position: -89px -86px;
+  transform: rotate(-90deg);
+}
+
+.step a {
+  color: #555;
+}
+
+.step a:hover {
+  color: #de6709;
+}
+
+.step-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 30px 0 0;
+  display: block;
+}
+
+.step-desc,
+.why,
+.about {
+  font-size: 16px;
+  color: #555;
+  text-align: justify;
+}
+
+.community {
+  background-color: #fff;
+  padding: 10px 20px 60px;
+  margin-top: -27px;
+  text-align: center;
+}
+
+.discussions {
+  margin: 30px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.discussion {
+  background-color: #f7f7f7;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  max-width: 600px;
+  width: 100%;
+  text-align: left;
+}
+
+.community-button a {
+  background-color: #de6f20;
+  color: #fff;
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.community-button a:hover {
+  background-color: #d5541e;
+}
+
+footer {
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+}
+
+.listing {
+  position: relative;
+  margin: 0;
+  padding: 0 40px;
+  line-height: 1.8;
+}
+
+.listing .hero-container {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.listing .hero-img {
+  width: 100%;
+  max-height: 480px;
+  object-fit: cover;
+  border-radius: 10px;
+  height: auto;
+  display: block;
+  min-height: 480px;
+  background-color: #f0f0f0;
+}
+
+.listing .tags {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.listing .tag {
+  background: #eee;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.listing .save-btn {
+  background: #de6f20;
+  color: white;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.listing .title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.listing .listing-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 15px 0 0;
+  line-height: 1.7rem;
+}
+
+.listing .listing-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.listing .info-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.listing .info-middle {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+.listing .info-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.listing .material-icons {
+  font-size: 16px;
+  vertical-align: middle;
+}
+
+.listing .hero-container:before {
+  content: 'Off Market';
+  position: absolute;
+  background: #fff;
+  padding: 0 5px;
+  border-radius: 6px;
+  left: 10px;
+  top: 10px;
+  font-size: 0.8rem;
+}
+
+.listing.oto:before {
+  content: 'Open To Offers';
+  position: absolute;
+  background: #e8ab18;
+  padding: 0 5px;
+  border-radius: 6px;
+  left: 150px;
+  top: 10px;
+  font-size: 0.8rem;
+  z-index: 2;
+}
+
+.thumbnail-overlay {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  background: rgba(255, 255, 255, 1);
+  border-radius: 10px;
+  padding: 5px;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  overflow-x: auto;
+  max-width: calc(100% - 16px);
+}
+
+.listing .hero-container:hover .thumbnail-overlay {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.thumbnail-overlay img {
+  width: 80px;
+  height: auto;
+  flex: 0 0 auto;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 4px;
+  background: white;
+  box-sizing: border-box;
+}
+
+.thumbnail-overlay img.active {
+  border: 5px solid #333;
+}
+
+.gallery-grid div > span.tag {
+  margin: 0 7px 0 0;
+  background: #333;
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 3px 5px;
+  border-radius: 4px;
+}
+
+.gallery-grid div > span.tag.offers {
+  background: #e8ab18;
+  border: 1px solid #e8ab18;
+  padding: 2px 4px;
+  text-transform: uppercase;
+}
+
